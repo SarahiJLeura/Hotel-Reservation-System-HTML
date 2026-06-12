@@ -1,0 +1,60 @@
+body{ margin: 0 auto; font-family: sans-serif, arial;}
+            .col-izq, .col-der, .col-cent{ width: 30%; display: flex; flex-direction: column; gap:15px;}
+            .logo{
+                color: #dba765; 
+                font-family: serif; 
+                font-weight: normal; 
+                font-size: 25px;
+                padding: 40px;
+            }
+            h1{font-size: 25px; padding: 0px 80px; font-family: serif; font-size: 30px; font-weight: normal;}
+            .buttons button, #submit-btn{
+                padding: 10px 10%;
+                width: 80%;
+                border: none;
+                color: #fff;
+                cursor: pointer;
+                transition: background ease 0.3s;
+                background-color: #dba765;
+                margin-top: 20px;
+                font-family: serif;
+            }
+            .buttons button:hover, .buttons #btn-exit:hover, #submit-btn:hover {background-color: #000;}
+            #btn-exit{background-color: #908e8b;}
+            .editable-input {
+                background: #d9d9d9;
+                color: #908e8b;
+                width: 80%;
+                cursor: not-allowed;
+                padding: 8px 5%;
+            }
+            .editable-input:enabled {
+                background: #f8f5f0;
+                color: black;
+                cursor: text;
+            }
+            label button{background-color: #fff; border: none;}
+            a{color: #908e8b;}
+            .container{
+                margin: 80px 10%;
+                display: flex;
+                justify-content: space-around;
+            }
+            .col-izq{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px
+            }
+            #avatar{border: none;}
+
+            @media screen and (min-width: 0px) and (max-width: 1024px){
+                .container{
+                    margin: 80px 5%;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                }
+                .col-izq, .col-der, .col-cent{width: 90%; margin-top: 20px;}
+                .col-izq img{width: 30%;}
+            }

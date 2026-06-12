@@ -1,0 +1,123 @@
+body {margin: 0 auto; font-family: sans-serif, Arial, serif; height: 100vh;}
+
+.container-contenido{
+    width: 80%;
+    margin: 80px 10%;
+    display: flex;
+}
+.h2{font-family: sans-serif; }
+.logo{
+    color: #dba765; 
+    font-family: serif; 
+    font-weight: normal; 
+    font-size: 25px;
+    padding: 40px;
+}
+h1{font-size: 25px; padding: 0px 80px; font-family: serif; font-size: 30px; font-weight: normal;}
+
+.calendar img{
+    width: 40px;
+    cursor: pointer;
+}
+
+.nav-links li {
+    position: relative;
+    cursor: pointer;
+    border-bottom: 1px solid #908e8b;
+}
+
+.nav-links.active{
+    display: flex;
+}
+
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    background: #d9d9d9;
+    position: absolute;
+    top: 247px;
+    left: 18%;
+    width: 200px;
+    padding: 15px;
+    gap: 15px;
+}
+.nav-links.active{
+    display: flex;
+}
+.calendar{
+    padding-top: 15px;
+    padding-left: 3%;
+    padding-right: 3%;
+    background-color: #d9d9d9;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+.exit-btn{
+    padding: 15px 7%;
+    font-family: serif;
+    background-color: #dba765;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 80%;
+    transition: background ease 0.3s;
+    margin-bottom: 30px;
+    font-family: serif;
+}
+.exit-btn:hover{ background-color: #000;}
+.calendar img:hover{filter: brightness(0) invert(1);}
+
+.calendar-container {
+    width: 100%;
+    background: #f8f5f0;
+    padding: 5%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 20px auto;
+}
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    color: #908e8b;
+    font-size: 18px;
+}
+.calendar-btn {
+    background: #dba765;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+}
+.calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    font-weight: bold;
+    color: #908e8b;
+    margin-top: 10px;
+}
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+}
+.calendar-day {
+    background: #d9d9d9;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.calendar-day:hover {
+    background: #dba765;
+    color: white;
+}
+section {
+    display: none;
+    background-color: #d9d9d9;
+}

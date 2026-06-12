@@ -1,0 +1,223 @@
+body {
+    margin: 0;
+    font-family: sans-serif, Arial ;
+}
+p{word-spacing: 1px; line-height: 20px; }
+h1, h4{font-family: serif; font-weight: normal;}
+h1{font-size: 38px;}
+h4{color: #dba765;}
+
+/*MENU GENERAL TODAS LAS PAGINAS*/
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 22px 8%;
+    width: 84%;
+    top: 0;
+}
+.navbar.scrolled {
+    background: black;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.nav-links li {
+    position: relative;
+}
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+.dropdown a:nth-child(1){display: flex; align-items:start;}
+.nav-links > li > a {
+    font-weight: bold;
+}
+
+.dropdown-content li a {
+    color: black;
+    display: block;
+    padding: 10px;
+    font-weight: normal;
+}
+.dropbtn{ cursor: pointer;}
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.drop-rooms{
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 24px;
+    height: 24px;
+    background-position: 0;
+}
+
+nav{ margin-left: auto;}
+
+.profile-pic {
+    width: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/*ENCABEZADO*/
+.encabezado .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 380px;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 990;
+}
+
+.img-encabezado{ 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%; height: 380px;
+    margin-top: 0; top: 0;
+    z-index: 985;
+}
+
+.titulo-encab {
+    position: absolute;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    z-index: 995;
+    margin: auto;
+}
+
+/*PIE DE PAGINA PARA PAGINAs*/
+.pie-part1{
+    display: flex; 
+    background-color: #333333; 
+    color: #fff; 
+    justify-content: space-around; 
+    padding: 50px 9%; 
+}
+.pie-part2{height: 50px; background-color: #000;}
+.colum{display: flex; flex-direction: column; width: 20%}
+.pie-dos{width: 15%;}
+.pie-pag .logo{color: #dba765; font-family: serif; font-weight: normal; font-size: 25px;}
+.pie-pag h1{ font-weight: bold; font-size: 32px;}
+.pie-pag p{ font-size: 14px;}
+.container-social-network{ width: 130px; display: flex; justify-content: space-between;}
+.container-social-network div{background-color: #dba765;}
+.logo-social-net{width: 17px; padding: 7px;}
+.logo-social-net:hover{cursor: pointer;}
+.list-General{list-style: none;}
+.list-General li{margin-bottom: 10px; display: flex;  align-items: center;}
+.list-General li a{text-decoration: none; color: #fff; transition: background-color 0.5s ease; font-weight: bold;}
+.list-General li a:hover{color: #dba765;}
+.container-pie-email{ display: flex; width: 100%;}
+.container-pie-email div{ background-color: #dba765; padding: 10px;}
+.container-pie-email div:hover{ cursor: pointer;}
+.container-pie-email img{ width: 30px;}
+.container-payment{ display: flex; justify-content: space-around; margin-top: 20px;}
+.payment-method{ width: 40px;}
+
+
+@media screen and (min-width: 1025px){
+    .logo{font-family: serif; font-size: 25px; color: #dba765;}
+    .navbar {
+        position: fixed;
+        background: transparent;
+        transition: background-color 0.3s ease;
+        z-index: 1000;
+    }
+    .nav-links {height: 16px;}
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+    .login-btn{
+        background-color: #dba765;
+        font-family: serif;
+        text-decoration: none;
+        padding: 10px 25px;
+        height: 20px;
+        position: absolute; top:-11px;
+    }
+    .login-btn a {
+        font-weight: normal !important;
+    }
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background: white;
+        list-style: none;
+        
+        left: 0;
+        min-width: 150px;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .drop-rooms{background-image: url(/hotel_reservaciones/assets/multimedia/pictures/icons/stat_minus.svg);}
+}
+
+@media (max-width: 1024px) {
+
+    .encabezado .overlay{ top: 58px}
+    .logo{color: #fff; font-weight: bold; font-size: 23px;}
+    .navbar{
+        background-color: #dba765;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #fff;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        width: 94%;
+        padding: 10px 2% 10px 4%;
+        z-index: 997;
+    }
+    .nav-links li a{justify-content: space-between;}
+    .nav-links a {
+        text-decoration: none;
+        font-family: serif;
+        color: black;
+    }
+    .nav-links a:hover {
+        color: rgb(89, 89, 251);
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .hamburger {
+        display: block;
+    }
+    .dropdown-content {
+        display: none;
+        flex-direction: column;
+        position: relative;
+        list-style: none;
+        background-color: rgb(224, 224, 224);
+    }
+    .dropdown.active .dropdown-content {
+        display: block;
+    }
+    .drop-rooms{background-image: url(/hotel_reservaciones/assets/multimedia/pictures/icons/add.svg);}
+}
+
+@media screen and (min-width: 681px) and (max-width: 1024px){
+    .navbar{ padding: 15px 2%; width: 96%;}
+    .dropdown-content{left: -4%; width: 100%;}
+    .pie-part1{ flex-wrap: wrap;}
+    .colum{width: 40%;}
+}
+
+@media (max-width: 680px) {
+    .navbar{ padding: 15px 4%; width: 92%;}
+    .dropdown-content{left: -4%; width: 96%;}
+    .pie-part1{ flex-direction: column;}
+    .colum{width: 90%; margin-left: 5% ; margin-right: 10%;}
+}

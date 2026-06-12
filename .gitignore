@@ -1,0 +1,8 @@
+# Ignorar archivos de configuración de Visual Studio Code
+.vscode/
+
+PHPMailer/
+
+assets/multimedia/
+
+db_sql/hotel_reser.sql

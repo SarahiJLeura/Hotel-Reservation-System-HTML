@@ -1,0 +1,60 @@
+body {margin: 0 auto; font-family: sans-serif, Arial, serif;}
+
+            .logo{
+                color: #dba765; 
+                font-family: serif; 
+                font-weight: normal; 
+                font-size: 25px;
+                padding: 40px;
+            }
+
+            .container-contenido{ 
+                display: flex; 
+                margin: 100px 15%; 
+                justify-content: space-between;
+                width: 70%;
+            }
+            label{
+                font-weight: bold; 
+                width: 40%;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .booking-form {display: flex; flex-wrap: wrap; width: 55%; justify-content: space-between;}
+            .container-total-to-pay{ 
+                background-color: #f8f5f0;
+                width: 30%;
+                padding: 20px 5%;
+            }
+
+            select, input{
+                background-color: #f8f5f0; 
+                border-radius: 5px;
+                border: none;
+                padding: 10px;
+            }
+            .buttons{width: 100%; display: flex; justify-content: space-between;}
+            .btn-gral{
+                width: 45%;
+                padding: 10px 2%;
+                border: none;
+                color: #fff;
+                cursor: pointer;
+                transition: background ease 0.3s;
+            }
+            #cancel{background-color: #908e8b;}
+            #continue{background-color: #dba765;}
+            #cancel:hover, #continue:hover{background-color: #000;}
+
+            @media screen and (min-width: 0px) and (max-width: 1024px){
+                .container-contenido{
+                    margin: 50px 10%;
+                    flex-direction: column;
+                    gap: 25px;
+                    align-items: center;
+                }
+                .booking-form{flex-wrap: nowrap; flex-direction: column; width: 90%; gap: 20px;}
+                label{width: 90%;}
+                .booking-form, .container-total-to-pay {width: 75%;}
+            }

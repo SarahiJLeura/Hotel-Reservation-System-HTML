@@ -1,0 +1,110 @@
+/*Contenido del Rooms */
+
+.img-encabezado{ 
+    background-image: url(../multimedia/pictures/rooms/hotel-rooms-3.jpg);
+}
+h2{font-family: serif;}
+
+/*CONTENEDORES DE LAS HABITACIONES*/ 
+.room-card {
+    position: relative;
+    width: 35%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.room-image {
+    width: 110%;
+    height: 110%;
+    display: block;
+}
+
+.overlay-div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #dba765;
+    opacity: 0.5;
+    z-index: 1;
+}
+
+.room-main-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    z-index: 2;
+}
+
+.room-price {
+    padding: 5px 10px;
+    width: 110px;
+    border-radius: 5px;
+    border: 2px solid #fff;
+    position: absolute;
+    transform: rotate(-90deg);
+    top:-130%; right: 60%;
+    translate: (-130%, 60%);
+}
+
+/* Estilos para el Hover */
+.room-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+}
+
+.room-card:hover .room-overlay {
+    opacity: 1;
+}
+
+.room-hover-info {
+    padding: 0px 10%;
+}
+
+.book-btn {
+    background: #dba765;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.book-btn:hover {
+    background: #c18a4a;
+}
+
+.container-contenido{margin: 10px 10% 60px;}
+.container-rooms-suits{ display: flex; justify-content: space-between; margin-top: 50px; margin-bottom: 50px;}
+.container-rooms-suits{ flex-wrap: wrap; gap: 50px;}
+  
+@media screen and (min-width: 681px) and (max-width: 1024px){
+    .container-contenido{margin: 50px 5% 60px;}
+    .room-card {width: 45%;}
+    .container-rooms-suits{ flex-wrap: wrap; gap: 50px;}
+
+    .room-price { top:-135%; right: 60%;translate: (-135%, 60%); }
+}
+
+@media screen and (min-width: 0px) and (max-width: 680px){
+    .room-card {width: 96%; height: 400px; margin: 10px 2%;}
+    .container-rooms-suits{flex-direction: column; gap: 50px;}
+    .container-contenido{margin: 10px 2% 100px;}
+
+    .room-price { top:-185%; right: 57%;translate: (-185%, 57%); }
+}
